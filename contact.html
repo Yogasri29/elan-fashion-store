@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Atelier — ÉLAN</title>
+  <meta name="description" content="Get in touch with ÉLAN's styling concierge, read shipping & return details, privacy policy and terms.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <div class="announcement-bar" role="region" aria-label="Store announcements">
+    <div class="announcement-bar__inner">
+      <span>Complimentary shipping on orders above ₹1,999</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <div style="display:flex; align-items:center; gap:0.5rem;">
+        <button type="button" class="menu-toggle" data-open-mobile-menu aria-label="Open menu"><i data-lucide="menu"></i></button>
+        <a href="index.html" class="brand-logo" aria-label="ÉLAN Home">ÉLAN<span class="brand-logo__dot"></span></a>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="shop.html?sort=newest" class="site-nav__link">New Arrivals</a>
+        <a href="shop.html" class="site-nav__link">Clothing</a>
+        <a href="shop.html?category=Ethnic%20Wear" class="site-nav__link">Collections</a>
+        <a href="index.html#lookbook" class="site-nav__link">Lookbook</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="Search"><i data-lucide="search"></i></button>
+        <button type="button" class="icon-btn icon-btn--account" data-open-account aria-label="Account"><i data-lucide="user"></i></button>
+        <button type="button" class="icon-btn" data-open-wishlist aria-label="Wishlist">
+          <i data-lucide="heart"></i><span class="badge-count is-empty" data-wishlist-count>0</span>
+        </button>
+        <button type="button" class="icon-btn" data-open-cart aria-label="Shopping bag">
+          <i data-lucide="shopping-bag"></i><span class="badge-count is-empty" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page-enter">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="page-hero__crumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Contact &amp; Care</span>
+        </nav>
+        <h1 class="page-hero__title">STYLING <em>CONCIERGE.</em></h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Atelier Details</span>
+            <p class="body-lead mt-sm">Reach out for sizing recommendations, capsule restocks, bridal fusion styling or press enquiries.</p>
+            <div class="mt-md">
+              <div class="contact-card">
+                <span class="contact-card__label">Flagship Studio</span>
+                <p class="contact-card__value">Kala Ghoda, Fort, Mumbai 400001</p>
+              </div>
+              <div class="contact-card">
+                <span class="contact-card__label">Email Concierge</span>
+                <p class="contact-card__value">atelier@elan-fashion.example</p>
+              </div>
+              <div class="contact-card">
+                <span class="contact-card__label">Atelier Hours</span>
+                <p class="contact-card__value">Tuesday – Sunday, 11:00 AM – 8:00 PM IST</p>
+              </div>
+            </div>
+          </div>
+
+          <form id="contactForm" class="summary-box" style="background:var(--bg-secondary);" novalidate>
+            <h2 class="summary-box__title">Send a Note</h2>
+            <div class="form-field">
+              <label for="ctName">Your Name *</label>
+              <input id="ctName" type="text" class="form-input" placeholder="Meera Nair" required>
+            </div>
+            <div class="form-field">
+              <label for="ctEmail">Email Address *</label>
+              <input id="ctEmail" type="email" class="form-input" placeholder="meera@example.com" required>
+            </div>
+            <div class="form-field">
+              <label for="ctTopic">Topic</label>
+              <select id="ctTopic" class="form-select">
+                <option>Sizing &amp; Fit Advice</option>
+                <option>Styling Request</option>
+                <option>Order &amp; Shipping Enquiry</option>
+                <option>Press &amp; Collaboration</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="ctMessage">Message *</label>
+              <textarea id="ctMessage" rows="4" class="form-textarea" placeholder="Tell us how we can assist you..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+            <p class="newsletter__message" id="contactMsg" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Policies Anchor Sections -->
+    <section class="section section--secondary">
+      <div class="container">
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:clamp(2rem, 4vw, 3.5rem);">
+          <div id="shipping">
+            <span class="eyebrow">Care Information</span>
+            <h2 class="section-heading mt-sm" style="font-size:2rem;">Shipping &amp; <em>Returns.</em></h2>
+            <p class="body-lead mt-sm" style="font-size:0.9rem;">Orders above ₹1,999 enjoy complimentary express shipping across India (₹149 flat below ₹1,999). Dispatches occur within 24 hours from Mumbai, delivering in 3–5 business days. Unworn pieces qualify for easy exchanges or returns within 14 days.</p>
+          </div>
+          <div id="privacy">
+            <span class="eyebrow">Transparency</span>
+            <h2 class="section-heading mt-sm" style="font-size:2rem;">Privacy <em>Policy.</em></h2>
+            <p class="body-lead mt-sm" style="font-size:0.9rem;">This ÉLAN website is a frontend portfolio showcase. Your bag, wishlist and recently viewed pieces are stored strictly in your browser's LocalStorage and are never transmitted to any third-party server or payment processor.</p>
+          </div>
+          <div id="terms">
+            <span class="eyebrow">Showcase</span>
+            <h2 class="section-heading mt-sm" style="font-size:2rem;">Terms of <em>Use.</em></h2>
+            <p class="body-lead mt-sm" style="font-size:0.9rem;">All pricing, inventory, shipping calculations and checkout confirmations displayed on this website are simulated for demonstration and design portfolio presentation purposes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <p>© 2026 ÉLAN Studio. Portfolio showcase project.</p>
+        <div class="footer-bottom__links">
+          <a href="shop.html">Collection</a>
+          <a href="about.html">Our Story</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/search-engine.js"></script>
+  <script src="js/recommendations.js"></script>
+  <script src="js/myntra-features.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('ctName').value.trim();
+      const email = document.getElementById('ctEmail').value.trim();
+      const msg = document.getElementById('ctMessage').value.trim();
+      const out = document.getElementById('contactMsg');
+      if (name.length < 2 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || msg.length < 6) {
+        out.textContent = 'Please complete your name, a valid email and a short message.';
+        out.className = 'newsletter__message is-error';
+        return;
+      }
+      out.textContent = 'Thank you for writing to ÉLAN. Our concierge demo has recorded your message.';
+      out.className = 'newsletter__message is-success';
+      this.reset();
+      if (window.ELAN) window.ELAN.showToast('Message sent to ÉLAN Concierge');
+    });
+  </script>
+</body>
+</html>

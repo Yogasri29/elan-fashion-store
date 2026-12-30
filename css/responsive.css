@@ -1,0 +1,516 @@
+/* ============================================================
+   ÉLAN — Responsive Breakpoints
+   Tested: 360px, 390px, 768px, 1024px, 1440px
+   ============================================================ */
+
+/* ---------- Laptop (<= 1080px) ---------- */
+@media (max-width: 1080px) {
+  .products-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .search-results {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  }
+
+  .footer-grid > :last-child {
+    grid-column: span 4;
+    max-width: 420px;
+  }
+
+  .categories-grid {
+    gap: 1.5rem;
+  }
+
+  .category-card:nth-child(2),
+  .category-card:nth-child(4) {
+    margin-top: 2rem;
+  }
+}
+
+/* ---------- Tablet (<= 1024px) ---------- */
+@media (max-width: 1024px) {
+  .site-nav {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .site-header__inner {
+    grid-template-columns: auto 1fr auto;
+  }
+
+  .brand-logo {
+    justify-self: center;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .category-card:nth-child(1),
+  .category-card:nth-child(2),
+  .category-card:nth-child(3),
+  .category-card:nth-child(4) {
+    grid-column: span 1;
+    margin-top: 0;
+  }
+
+  .editorial-dark {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .editorial-dark__media {
+    order: -1;
+  }
+
+  .shop-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .filters-sidebar {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    padding: 1.5rem;
+    background: var(--bg-secondary);
+    margin-bottom: 1rem;
+  }
+
+  .filters-sidebar.is-collapsed {
+    display: none;
+  }
+
+  .filter-group {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .pdp-grid,
+  .cart-layout,
+  .checkout-layout,
+  .split-feature,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pdp-info,
+  .summary-box {
+    position: static;
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .lookbook-card--tall,
+  .lookbook-card--wide,
+  .lookbook-card--half,
+  .lookbook-card--feature {
+    grid-column: span 6;
+    aspect-ratio: 3 / 4;
+  }
+
+  .look-modal-grid,
+  .quickview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quickview-media,
+  .look-modal-media {
+    aspect-ratio: 4 / 3;
+    max-height: 46vh;
+  }
+}
+
+/* ---------- Mobile (<= 768px) ---------- */
+@media (max-width: 768px) {
+  :root {
+    --nav-height: 64px;
+    --announcement-height: 32px;
+  }
+
+  .announcement-bar {
+    font-size: 0.56rem;
+    letter-spacing: 0.14em;
+  }
+
+  .announcement-bar__extra {
+    display: none;
+  }
+
+  .header-actions {
+    gap: 0.25rem;
+  }
+
+  .header-actions .icon-btn--account {
+    display: none;
+  }
+
+  .hero {
+    min-height: 92svh;
+    align-items: flex-end;
+  }
+
+  .hero__image {
+    object-position: 74% 12%;
+  }
+
+  .hero__scrim {
+    background: linear-gradient(
+      180deg,
+      rgba(246, 242, 236, 0.14) 0%,
+      rgba(246, 242, 236, 0.35) 38%,
+      rgba(246, 242, 236, 0.94) 76%,
+      rgba(246, 242, 236, 0.98) 100%
+    );
+  }
+
+  .hero__content {
+    padding-top: 8rem;
+    padding-bottom: 4.25rem;
+  }
+
+  .hero__scroll,
+  .hero__season-tag {
+    display: none;
+  }
+
+  .hero__actions {
+    gap: 1rem 1.5rem;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .products-grid,
+  .products-grid--3,
+  .search-results {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 0.9rem;
+  }
+
+  /* Keep quick add accessible on touch devices */
+  .product-card__overlay {
+    transform: translateY(0);
+    opacity: 1;
+    position: static;
+    margin-top: 0.6rem;
+    grid-template-columns: 1fr auto;
+    border: 1px solid var(--border);
+  }
+
+  .product-card__quick-add,
+  .product-card__quick-view {
+    padding: 0.65rem 0.5rem;
+    font-size: 0.58rem;
+  }
+
+  .product-card__media {
+    margin-bottom: 0.65rem;
+  }
+
+  .product-card__row {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .lookbook-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lookbook-card--tall,
+  .lookbook-card--wide,
+  .lookbook-card--half,
+  .lookbook-card--feature {
+    grid-column: span 1;
+    aspect-ratio: 3 / 4;
+  }
+
+  .lookbook-card__meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .filters-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .pdp-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .pdp-thumbs {
+    flex-direction: row;
+    order: 2;
+    overflow-x: auto;
+  }
+
+  .pdp-thumb {
+    flex: 0 0 68px;
+  }
+
+  .pdp-actions {
+    grid-template-columns: 100px 1fr;
+  }
+
+  .pdp-wish-btn {
+    grid-column: span 2;
+    width: 100%;
+  }
+
+  .cart-table-head {
+    display: none;
+  }
+
+  .cart-row {
+    grid-template-columns: 1fr auto;
+    gap: 1rem;
+  }
+
+  .cart-row__product {
+    grid-column: span 2;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-field--full {
+    grid-column: span 1;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.25rem 1.5rem;
+  }
+
+  .footer-grid > :first-child,
+  .footer-grid > :last-child {
+    grid-column: span 2;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .newsletter__form {
+    flex-direction: column;
+    border-bottom: none;
+    gap: 0.75rem;
+  }
+
+  .newsletter__input {
+    border-bottom: 1px solid var(--text-primary);
+    width: 100%;
+  }
+
+  .newsletter__submit {
+    width: 100%;
+    background: var(--text-primary);
+    color: var(--white);
+    justify-content: center;
+  }
+
+  .toast-container {
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+  }
+
+  .toast {
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .back-to-top {
+    right: 1rem;
+    bottom: 1rem;
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* ---------- Small Mobile (<= 390px) ---------- */
+@media (max-width: 390px) {
+  .categories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__title {
+    font-size: 2.85rem;
+  }
+
+  .brand-logo {
+    font-size: 1.35rem;
+    letter-spacing: 0.2em;
+  }
+
+  .products-grid {
+    gap: 1.25rem 0.65rem;
+  }
+}
+
+/* Mobile filter toggle helper */
+.mobile-filter-toggle {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .mobile-filter-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.55rem 1rem;
+    border: 1px solid var(--text-primary);
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+}
+
+/* ============================================================
+   ÉLAN — Universal Marketplace Responsive Rules
+   ============================================================ */
+@media (max-width: 1180px) {
+  .budget-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .discovery-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1024px) {
+  .segments-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .service-split {
+    grid-template-columns: 1fr;
+  }
+  .fit-option-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  /* Proper slide-over mobile filter drawer */
+  .filters-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: min(88vw, 360px);
+    height: 100vh;
+    z-index: 410;
+    background: var(--bg-primary);
+    padding: 1.5rem;
+    overflow-y: auto;
+    display: flex !important;
+    flex-direction: column;
+    transform: translateX(-105%);
+    transition: transform 0.45s var(--ease-out-expo);
+    box-shadow: 12px 0 40px rgba(0, 0, 0, 0.18);
+    margin: 0;
+  }
+  .filters-sidebar.is-open {
+    transform: translateX(0);
+  }
+  .filters-drawer-head {
+    display: flex;
+  }
+}
+
+@media (max-width: 768px) {
+  .budget-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .discovery-form {
+    grid-template-columns: 1fr;
+  }
+  .fit-stepper {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 0.9rem;
+  }
+  .fit-option-grid,
+  .fit-option-grid--2 {
+    grid-template-columns: 1fr;
+  }
+  .look-bundle-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 390px) {
+  .segments-grid {
+    grid-template-columns: 1fr;
+  }
+  .age-pill-card {
+    min-width: 132px;
+    padding: 0.95rem 1rem;
+  }
+}
+
+/* ============================================================
+   ÉLAN — Myntra-Grade Features Responsive Rules
+   ============================================================ */
+@media (max-width: 1024px) {
+  .pdp-grid--myntra {
+    grid-template-columns: 1fr;
+  }
+  .reviews-overview,
+  .reviews-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .pdp-angles-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+  .pdp-specs-grid {
+    grid-template-columns: 1fr;
+  }
+  .pdp-sticky-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 250;
+    background: rgba(246, 242, 236, 0.98);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid var(--border);
+    padding: 0.7rem 1rem calc(0.7rem + env(safe-area-inset-bottom, 0px));
+    display: flex;
+    gap: 0.65rem;
+    align-items: center;
+  }
+  .pdp-sticky-bar .pdp-wish-btn {
+    width: 48px;
+    flex-shrink: 0;
+    grid-column: auto;
+  }
+  .product-card__similar-btn {
+    opacity: 1;
+    transform: none;
+  }
+  .card-slide-dots,
+  .card-angle-tag {
+    display: none;
+  }
+  .lightbox__nav {
+    width: 38px;
+    height: 38px;
+  }
+}

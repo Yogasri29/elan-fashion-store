@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story — ÉLAN</title>
+  <meta name="description" content="Discover the creative philosophy, natural fabrics and modern Indian craftsmanship behind ÉLAN.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <div class="announcement-bar" role="region" aria-label="Store announcements">
+    <div class="announcement-bar__inner">
+      <span>Complimentary shipping on orders above ₹1,999</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <div style="display:flex; align-items:center; gap:0.5rem;">
+        <button type="button" class="menu-toggle" data-open-mobile-menu aria-label="Open menu"><i data-lucide="menu"></i></button>
+        <a href="index.html" class="brand-logo" aria-label="ÉLAN Home">ÉLAN<span class="brand-logo__dot"></span></a>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="shop.html?sort=newest" class="site-nav__link">New Arrivals</a>
+        <a href="shop.html" class="site-nav__link">Clothing</a>
+        <a href="shop.html?category=Ethnic%20Wear" class="site-nav__link">Collections</a>
+        <a href="index.html#lookbook" class="site-nav__link">Lookbook</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="Search"><i data-lucide="search"></i></button>
+        <button type="button" class="icon-btn icon-btn--account" data-open-account aria-label="Account"><i data-lucide="user"></i></button>
+        <button type="button" class="icon-btn" data-open-wishlist aria-label="Wishlist">
+          <i data-lucide="heart"></i><span class="badge-count is-empty" data-wishlist-count>0</span>
+        </button>
+        <button type="button" class="icon-btn" data-open-cart aria-label="Shopping bag">
+          <i data-lucide="shopping-bag"></i><span class="badge-count is-empty" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page-enter">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="page-hero__crumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Our Story</span>
+        </nav>
+        <h1 class="page-hero__title">NOT JUST WHAT YOU WEAR.<br><em>WHO YOU ARE.</em></h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="split-feature">
+          <div class="split-feature__media reveal-clip">
+            <img src="assets/images/cat-dress-edit.jpg" alt="Minimalist champagne silk dress representing ÉLAN's design philosophy">
+          </div>
+          <div class="split-feature__body reveal">
+            <span class="eyebrow">The Manifesto</span>
+            <h2 class="section-heading">Quiet Confidence, <em>Tailored.</em></h2>
+            <p class="body-lead">ÉLAN was founded on a simple conviction: modern dressing shouldn't shout to be noticed. We design versatile, sculptural garments that move seamlessly from studio mornings to late gallery evenings.</p>
+            <p class="body-lead">Drawing inspiration from architectural minimalism and tactile Indian textiles, every silhouette is shaped with generous ease, neutral earth tones and disciplined construction.</p>
+            <a href="shop.html" class="btn btn--primary mt-sm">Explore The Collection</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--secondary" id="craft">
+      <div class="container">
+        <div class="split-feature">
+          <div class="split-feature__body reveal">
+            <span class="eyebrow">Fabric &amp; Craft</span>
+            <h2 class="section-heading">Considered Materials, <em>Small Batches.</em></h2>
+            <p class="body-lead">We partner with independent ateliers in Jaipur and Mumbai to produce limited editions in European flax linen, mulberry silk blends, organic combed cotton poplin and luminous chanderi.</p>
+            <p class="body-lead">By producing mindfully rather than chasing weekly trends, we focus our investment where it truly matters: natural fibres, clean interior finishes and silhouettes built to last.</p>
+            <a href="contact.html" class="link-editorial mt-sm">Connect With Our Atelier <i data-lucide="arrow-right"></i></a>
+          </div>
+          <div class="split-feature__media reveal-clip">
+            <img src="assets/images/cat-fusion.jpg" alt="Handcrafted ivory chanderi Indian fusion co-ord set" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="container text-center" style="max-width:740px;">
+        <span class="eyebrow eyebrow--light eyebrow--plain">Edition 04</span>
+        <h2 class="editorial-dark__title" style="margin-block:1.25rem 1.75rem;">
+          DESIGNED FOR <em>MOVEMENT,</em><br>CRAFTED FOR <em>STILLNESS.</em>
+        </h2>
+        <a href="shop.html?sort=newest" class="btn btn--light">Shop New Arrivals</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand__logo">ÉLAN</a>
+          <p class="footer-brand__text">The art of everyday style.</p>
+        </div>
+        <div>
+          <h3 class="footer-col__title">Shop</h3>
+          <ul class="footer-col__list">
+            <li><a href="shop.html?sort=newest">New Arrivals</a></li>
+            <li><a href="shop.html?category=Dresses">Dresses</a></li>
+            <li><a href="shop.html?category=Ethnic%20Wear">Indian Fusion</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col__title">Brand</h3>
+          <ul class="footer-col__list">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="index.html#lookbook">Lookbook</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col__title">Care</h3>
+          <ul class="footer-col__list">
+            <li><a href="cart.html">Shopping Bag</a></li>
+            <li><a href="checkout.html">Checkout Demo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col__title">Journal Dispatch</h3>
+          <form class="footer-newsletter__form" data-newsletter-form novalidate>
+            <input type="email" class="footer-newsletter__input" placeholder="Email address" required>
+            <button type="submit" class="footer-newsletter__btn">Join</button>
+          </form>
+          <p class="newsletter__message" data-newsletter-msg aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 ÉLAN Studio. Portfolio showcase project.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/search-engine.js"></script>
+  <script src="js/recommendations.js"></script>
+  <script src="js/myntra-features.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

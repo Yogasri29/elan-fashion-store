@@ -1,0 +1,51 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*secret*
+
+# OS & System files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor & IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.cache
+temp/
+tmp/
+
+# Node / Python tooling artifacts (not needed for static site)
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Generated local build / archive outputs
+dist/
+build/
+*.zip
+*.tar.gz

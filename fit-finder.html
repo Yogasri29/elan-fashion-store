@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Your Perfect Fit — ÉLAN Measurement Assistant</title>
+  <meta name="description" content="Private multi-step measurement assistant comparing real body measurements against actual ÉLAN size charts for Women, Men, Kids and Footwear.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="announcement-bar" role="region" aria-label="Store announcements">
+    <div class="announcement-bar__inner"><span>Private Fit Assistant · Measurements Stay 100% Local in Your Browser</span></div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <div style="display:flex; align-items:center; gap:0.5rem;">
+        <button type="button" class="menu-toggle" data-open-mobile-menu aria-label="Open menu"><i data-lucide="menu"></i></button>
+        <a href="index.html" class="brand-logo" aria-label="ÉLAN Home">ÉLAN<span class="brand-logo__dot"></span></a>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="shop.html?sort=newest" class="site-nav__link">New Arrivals</a>
+        <a href="shop.html?gender=Women" class="site-nav__link">Women</a>
+        <a href="shop.html?gender=Men" class="site-nav__link">Men</a>
+        <a href="shop.html?gender=Kids" class="site-nav__link">Kids</a>
+        <a href="shop.html" class="site-nav__link">Collections</a>
+        <a href="style-discovery.html" class="site-nav__link">Style Discovery</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="Search"><i data-lucide="search"></i></button>
+        <button type="button" class="icon-btn" data-open-wishlist aria-label="Wishlist"><i data-lucide="heart"></i><span class="badge-count is-empty" data-wishlist-count>0</span></button>
+        <button type="button" class="icon-btn" data-open-cart aria-label="Shopping bag"><i data-lucide="shopping-bag"></i><span class="badge-count is-empty" data-cart-count>0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page-enter">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="page-hero__crumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>Find Your Perfect Fit</span>
+        </nav>
+        <div class="page-hero__row">
+          <h1 class="page-hero__title">FIND YOUR <em>PERFECT FIT.</em></h1>
+          <p class="page-hero__meta">Six calm steps to match your measurements with our actual garment size charts for Women, Men, Kids &amp; Footwear.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--sm">
+      <div class="container" id="fitWizardMount"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <p>© 2026 ÉLAN Studio. Fit measurements are never transmitted externally.</p>
+        <div class="footer-bottom__links">
+          <a href="shop.html">Collection</a>
+          <a href="style-discovery.html">Style Discovery</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/search-engine.js"></script>
+  <script src="js/recommendations.js"></script>
+  <script src="js/myntra-features.js"></script>
+  <script src="js/fit-assistant.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const p = new URLSearchParams(window.location.search);
+      window.ELAN_FIT.mountWizard(document.getElementById('fitWizardMount'), {
+        gender: p.get('gender') || undefined,
+        chartKey: p.get('chart') || undefined,
+      });
+    });
+  </script>
+</body>
+</html>

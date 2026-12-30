@@ -1,0 +1,372 @@
+{
+  "assets/banners/editorial-dark.jpg": [
+    "assets/images/angles/editorial-dark__fit.jpg",
+    "assets/images/angles/editorial-dark__detail.jpg",
+    "assets/images/angles/editorial-dark__drape.jpg"
+  ],
+  "assets/images/cat-denim.jpg": [
+    "assets/images/angles/cat-denim__fit.jpg",
+    "assets/images/angles/cat-denim__detail.jpg",
+    "assets/images/angles/cat-denim__drape.jpg"
+  ],
+  "assets/images/cat-essentials.jpg": [
+    "assets/images/angles/cat-essentials__fit.jpg",
+    "assets/images/angles/cat-essentials__detail.jpg",
+    "assets/images/angles/cat-essentials__drape.jpg"
+  ],
+  "assets/images/cat-fusion.jpg": [
+    "assets/images/angles/cat-fusion__fit.jpg",
+    "assets/images/angles/cat-fusion__detail.jpg",
+    "assets/images/angles/cat-fusion__drape.jpg"
+  ],
+  "assets/images/catalog/a-belt-wallet-1.jpg": [
+    "assets/images/angles/a-belt-wallet-1__fit.jpg",
+    "assets/images/angles/a-belt-wallet-1__detail.jpg",
+    "assets/images/angles/a-belt-wallet-1__drape.jpg"
+  ],
+  "assets/images/catalog/a-hoops-gold.jpg": [
+    "assets/images/angles/a-hoops-gold__fit.jpg",
+    "assets/images/angles/a-hoops-gold__detail.jpg",
+    "assets/images/angles/a-hoops-gold__drape.jpg"
+  ],
+  "assets/images/catalog/a-jewel-earrings.jpg": [
+    "assets/images/angles/a-jewel-earrings__fit.jpg",
+    "assets/images/angles/a-jewel-earrings__detail.jpg",
+    "assets/images/angles/a-jewel-earrings__drape.jpg"
+  ],
+  "assets/images/catalog/a-jewel-layered.jpg": [
+    "assets/images/angles/a-jewel-layered__fit.jpg",
+    "assets/images/angles/a-jewel-layered__detail.jpg",
+    "assets/images/angles/a-jewel-layered__drape.jpg"
+  ],
+  "assets/images/catalog/a-jewel-necklace.jpg": [
+    "assets/images/angles/a-jewel-necklace__fit.jpg",
+    "assets/images/angles/a-jewel-necklace__detail.jpg",
+    "assets/images/angles/a-jewel-necklace__drape.jpg"
+  ],
+  "assets/images/catalog/a-scarf-bag.jpg": [
+    "assets/images/angles/a-scarf-bag__fit.jpg",
+    "assets/images/angles/a-scarf-bag__detail.jpg",
+    "assets/images/angles/a-scarf-bag__drape.jpg"
+  ],
+  "assets/images/catalog/a-sunglasses-1.jpg": [
+    "assets/images/angles/a-sunglasses-1__fit.jpg",
+    "assets/images/angles/a-sunglasses-1__detail.jpg",
+    "assets/images/angles/a-sunglasses-1__drape.jpg"
+  ],
+  "assets/images/catalog/a-sunglasses-2.jpg": [
+    "assets/images/angles/a-sunglasses-2__fit.jpg",
+    "assets/images/angles/a-sunglasses-2__detail.jpg",
+    "assets/images/angles/a-sunglasses-2__drape.jpg"
+  ],
+  "assets/images/catalog/a-wallet-leather.jpg": [
+    "assets/images/angles/a-wallet-leather__fit.jpg",
+    "assets/images/angles/a-wallet-leather__detail.jpg",
+    "assets/images/angles/a-wallet-leather__drape.jpg"
+  ],
+  "assets/images/catalog/a-watch-leather.jpg": [
+    "assets/images/angles/a-watch-leather__fit.jpg",
+    "assets/images/angles/a-watch-leather__detail.jpg",
+    "assets/images/angles/a-watch-leather__drape.jpg"
+  ],
+  "assets/images/catalog/a-watch-minimal.jpg": [
+    "assets/images/angles/a-watch-minimal__fit.jpg",
+    "assets/images/angles/a-watch-minimal__detail.jpg",
+    "assets/images/angles/a-watch-minimal__drape.jpg"
+  ],
+  "assets/images/catalog/a-watch-silver.jpg": [
+    "assets/images/angles/a-watch-silver__fit.jpg",
+    "assets/images/angles/a-watch-silver__detail.jpg",
+    "assets/images/angles/a-watch-silver__drape.jpg"
+  ],
+  "assets/images/catalog/bag-crossbody.jpg": [
+    "assets/images/angles/bag-crossbody__fit.jpg",
+    "assets/images/angles/bag-crossbody__detail.jpg",
+    "assets/images/angles/bag-crossbody__drape.jpg"
+  ],
+  "assets/images/catalog/bag-handbag-black.jpg": [
+    "assets/images/angles/bag-handbag-black__fit.jpg",
+    "assets/images/angles/bag-handbag-black__detail.jpg",
+    "assets/images/angles/bag-handbag-black__drape.jpg"
+  ],
+  "assets/images/catalog/bag-shoulder.jpg": [
+    "assets/images/angles/bag-shoulder__fit.jpg",
+    "assets/images/angles/bag-shoulder__detail.jpg",
+    "assets/images/angles/bag-shoulder__drape.jpg"
+  ],
+  "assets/images/catalog/bag-tote-brown.jpg": [
+    "assets/images/angles/bag-tote-brown__fit.jpg",
+    "assets/images/angles/bag-tote-brown__detail.jpg",
+    "assets/images/angles/bag-tote-brown__drape.jpg"
+  ],
+  "assets/images/catalog/beauty-cosmetics.jpg": [
+    "assets/images/angles/beauty-cosmetics__fit.jpg",
+    "assets/images/angles/beauty-cosmetics__detail.jpg",
+    "assets/images/angles/beauty-cosmetics__drape.jpg"
+  ],
+  "assets/images/catalog/beauty-lipstick.jpg": [
+    "assets/images/angles/beauty-lipstick__fit.jpg",
+    "assets/images/angles/beauty-lipstick__detail.jpg",
+    "assets/images/angles/beauty-lipstick__drape.jpg"
+  ],
+  "assets/images/catalog/beauty-perfume.jpg": [
+    "assets/images/angles/beauty-perfume__fit.jpg",
+    "assets/images/angles/beauty-perfume__detail.jpg",
+    "assets/images/angles/beauty-perfume__drape.jpg"
+  ],
+  "assets/images/catalog/beauty-serum.jpg": [
+    "assets/images/angles/beauty-serum__fit.jpg",
+    "assets/images/angles/beauty-serum__detail.jpg",
+    "assets/images/angles/beauty-serum__drape.jpg"
+  ],
+  "assets/images/catalog/cat-men-hero.jpg": [
+    "assets/images/angles/cat-men-hero__fit.jpg",
+    "assets/images/angles/cat-men-hero__detail.jpg",
+    "assets/images/angles/cat-men-hero__drape.jpg"
+  ],
+  "assets/images/catalog/e-kurta-m.jpg": [
+    "assets/images/angles/e-kurta-m__fit.jpg",
+    "assets/images/angles/e-kurta-m__detail.jpg",
+    "assets/images/angles/e-kurta-m__drape.jpg"
+  ],
+  "assets/images/catalog/e-saree-1.jpg": [
+    "assets/images/angles/e-saree-1__fit.jpg",
+    "assets/images/angles/e-saree-1__detail.jpg",
+    "assets/images/angles/e-saree-1__drape.jpg"
+  ],
+  "assets/images/catalog/e-saree-2.jpg": [
+    "assets/images/angles/e-saree-2__fit.jpg",
+    "assets/images/angles/e-saree-2__detail.jpg",
+    "assets/images/angles/e-saree-2__drape.jpg"
+  ],
+  "assets/images/catalog/f-formal-m.jpg": [
+    "assets/images/angles/f-formal-m__fit.jpg",
+    "assets/images/angles/f-formal-m__detail.jpg",
+    "assets/images/angles/f-formal-m__drape.jpg"
+  ],
+  "assets/images/catalog/f-heels-w.jpg": [
+    "assets/images/angles/f-heels-w__fit.jpg",
+    "assets/images/angles/f-heels-w__detail.jpg",
+    "assets/images/angles/f-heels-w__drape.jpg"
+  ],
+  "assets/images/catalog/f-loafer-black.jpg": [
+    "assets/images/angles/f-loafer-black__fit.jpg",
+    "assets/images/angles/f-loafer-black__detail.jpg",
+    "assets/images/angles/f-loafer-black__drape.jpg"
+  ],
+  "assets/images/catalog/f-sandals-w.jpg": [
+    "assets/images/angles/f-sandals-w__fit.jpg",
+    "assets/images/angles/f-sandals-w__detail.jpg",
+    "assets/images/angles/f-sandals-w__drape.jpg"
+  ],
+  "assets/images/catalog/f-sneaker-sport.jpg": [
+    "assets/images/angles/f-sneaker-sport__fit.jpg",
+    "assets/images/angles/f-sneaker-sport__detail.jpg",
+    "assets/images/angles/f-sneaker-sport__drape.jpg"
+  ],
+  "assets/images/catalog/f-sneaker-white.jpg": [
+    "assets/images/angles/f-sneaker-white__fit.jpg",
+    "assets/images/angles/f-sneaker-white__detail.jpg",
+    "assets/images/angles/f-sneaker-white__drape.jpg"
+  ],
+  "assets/images/catalog/k-baby-romper.jpg": [
+    "assets/images/angles/k-baby-romper__fit.jpg",
+    "assets/images/angles/k-baby-romper__detail.jpg",
+    "assets/images/angles/k-baby-romper__drape.jpg"
+  ],
+  "assets/images/catalog/k-clothes-rack.jpg": [
+    "assets/images/angles/k-clothes-rack__fit.jpg",
+    "assets/images/angles/k-clothes-rack__detail.jpg",
+    "assets/images/angles/k-clothes-rack__drape.jpg"
+  ],
+  "assets/images/catalog/k-girls-dress.jpg": [
+    "assets/images/angles/k-girls-dress__fit.jpg",
+    "assets/images/angles/k-girls-dress__detail.jpg",
+    "assets/images/angles/k-girls-dress__drape.jpg"
+  ],
+  "assets/images/catalog/k-party-dress.jpg": [
+    "assets/images/angles/k-party-dress__fit.jpg",
+    "assets/images/angles/k-party-dress__detail.jpg",
+    "assets/images/angles/k-party-dress__drape.jpg"
+  ],
+  "assets/images/catalog/k-shoes-sneaker.jpg": [
+    "assets/images/angles/k-shoes-sneaker__fit.jpg",
+    "assets/images/angles/k-shoes-sneaker__detail.jpg",
+    "assets/images/angles/k-shoes-sneaker__drape.jpg"
+  ],
+  "assets/images/catalog/k-toddler-knit.jpg": [
+    "assets/images/angles/k-toddler-knit__fit.jpg",
+    "assets/images/angles/k-toddler-knit__detail.jpg",
+    "assets/images/angles/k-toddler-knit__drape.jpg"
+  ],
+  "assets/images/catalog/k-uniform-school.jpg": [
+    "assets/images/angles/k-uniform-school__fit.jpg",
+    "assets/images/angles/k-uniform-school__detail.jpg",
+    "assets/images/angles/k-uniform-school__drape.jpg"
+  ],
+  "assets/images/catalog/m-blazer-dark.jpg": [
+    "assets/images/angles/m-blazer-dark__fit.jpg",
+    "assets/images/angles/m-blazer-dark__detail.jpg",
+    "assets/images/angles/m-blazer-dark__drape.jpg"
+  ],
+  "assets/images/catalog/m-editorial-1.jpg": [
+    "assets/images/angles/m-editorial-1__fit.jpg",
+    "assets/images/angles/m-editorial-1__detail.jpg",
+    "assets/images/angles/m-editorial-1__drape.jpg"
+  ],
+  "assets/images/catalog/m-hoodie-grey.jpg": [
+    "assets/images/angles/m-hoodie-grey__fit.jpg",
+    "assets/images/angles/m-hoodie-grey__detail.jpg",
+    "assets/images/angles/m-hoodie-grey__drape.jpg"
+  ],
+  "assets/images/catalog/m-jacket-denim.jpg": [
+    "assets/images/angles/m-jacket-denim__fit.jpg",
+    "assets/images/angles/m-jacket-denim__detail.jpg",
+    "assets/images/angles/m-jacket-denim__drape.jpg"
+  ],
+  "assets/images/catalog/m-jacket-leather.jpg": [
+    "assets/images/angles/m-jacket-leather__fit.jpg",
+    "assets/images/angles/m-jacket-leather__detail.jpg",
+    "assets/images/angles/m-jacket-leather__drape.jpg"
+  ],
+  "assets/images/catalog/m-jeans-blue.jpg": [
+    "assets/images/angles/m-jeans-blue__fit.jpg",
+    "assets/images/angles/m-jeans-blue__detail.jpg",
+    "assets/images/angles/m-jeans-blue__drape.jpg"
+  ],
+  "assets/images/catalog/m-portrait-shirt.jpg": [
+    "assets/images/angles/m-portrait-shirt__fit.jpg",
+    "assets/images/angles/m-portrait-shirt__detail.jpg",
+    "assets/images/angles/m-portrait-shirt__drape.jpg"
+  ],
+  "assets/images/catalog/m-shirt-black.jpg": [
+    "assets/images/angles/m-shirt-black__fit.jpg",
+    "assets/images/angles/m-shirt-black__detail.jpg",
+    "assets/images/angles/m-shirt-black__drape.jpg"
+  ],
+  "assets/images/catalog/m-shirt-oxford.jpg": [
+    "assets/images/angles/m-shirt-oxford__fit.jpg",
+    "assets/images/angles/m-shirt-oxford__detail.jpg",
+    "assets/images/angles/m-shirt-oxford__drape.jpg"
+  ],
+  "assets/images/catalog/m-shorts-chino.jpg": [
+    "assets/images/angles/m-shorts-chino__fit.jpg",
+    "assets/images/angles/m-shorts-chino__detail.jpg",
+    "assets/images/angles/m-shorts-chino__drape.jpg"
+  ],
+  "assets/images/catalog/m-suit-charcoal.jpg": [
+    "assets/images/angles/m-suit-charcoal__fit.jpg",
+    "assets/images/angles/m-suit-charcoal__detail.jpg",
+    "assets/images/angles/m-suit-charcoal__drape.jpg"
+  ],
+  "assets/images/catalog/m-trousers-slim.jpg": [
+    "assets/images/angles/m-trousers-slim__fit.jpg",
+    "assets/images/angles/m-trousers-slim__detail.jpg",
+    "assets/images/angles/m-trousers-slim__drape.jpg"
+  ],
+  "assets/images/catalog/m-tshirt-white.jpg": [
+    "assets/images/angles/m-tshirt-white__fit.jpg",
+    "assets/images/angles/m-tshirt-white__detail.jpg",
+    "assets/images/angles/m-tshirt-white__drape.jpg"
+  ],
+  "assets/images/catalog/w-blouse-linen.jpg": [
+    "assets/images/angles/w-blouse-linen__fit.jpg",
+    "assets/images/angles/w-blouse-linen__detail.jpg",
+    "assets/images/angles/w-blouse-linen__drape.jpg"
+  ],
+  "assets/images/catalog/w-coat-beige.jpg": [
+    "assets/images/angles/w-coat-beige__fit.jpg",
+    "assets/images/angles/w-coat-beige__detail.jpg",
+    "assets/images/angles/w-coat-beige__drape.jpg"
+  ],
+  "assets/images/catalog/w-dress-boho.jpg": [
+    "assets/images/angles/w-dress-boho__fit.jpg",
+    "assets/images/angles/w-dress-boho__detail.jpg",
+    "assets/images/angles/w-dress-boho__drape.jpg"
+  ],
+  "assets/images/catalog/w-dress-evening.jpg": [
+    "assets/images/angles/w-dress-evening__fit.jpg",
+    "assets/images/angles/w-dress-evening__detail.jpg",
+    "assets/images/angles/w-dress-evening__drape.jpg"
+  ],
+  "assets/images/catalog/w-dress-floral.jpg": [
+    "assets/images/angles/w-dress-floral__fit.jpg",
+    "assets/images/angles/w-dress-floral__detail.jpg",
+    "assets/images/angles/w-dress-floral__drape.jpg"
+  ],
+  "assets/images/catalog/w-jeans-denim.jpg": [
+    "assets/images/angles/w-jeans-denim__fit.jpg",
+    "assets/images/angles/w-jeans-denim__detail.jpg",
+    "assets/images/angles/w-jeans-denim__drape.jpg"
+  ],
+  "assets/images/catalog/w-skirt-midi.jpg": [
+    "assets/images/angles/w-skirt-midi__fit.jpg",
+    "assets/images/angles/w-skirt-midi__detail.jpg",
+    "assets/images/angles/w-skirt-midi__drape.jpg"
+  ],
+  "assets/images/catalog/w-sweater-knit.jpg": [
+    "assets/images/angles/w-sweater-knit__fit.jpg",
+    "assets/images/angles/w-sweater-knit__detail.jpg",
+    "assets/images/angles/w-sweater-knit__drape.jpg"
+  ],
+  "assets/images/catalog/w-top-minimal.jpg": [
+    "assets/images/angles/w-top-minimal__fit.jpg",
+    "assets/images/angles/w-top-minimal__detail.jpg",
+    "assets/images/angles/w-top-minimal__drape.jpg"
+  ],
+  "assets/images/catalog/w-trouser-cream.jpg": [
+    "assets/images/angles/w-trouser-cream__fit.jpg",
+    "assets/images/angles/w-trouser-cream__detail.jpg",
+    "assets/images/angles/w-trouser-cream__drape.jpg"
+  ],
+  "assets/images/prod-belt-detail.jpg": [
+    "assets/images/angles/prod-belt-detail__fit.jpg",
+    "assets/images/angles/prod-belt-detail__detail.jpg",
+    "assets/images/angles/prod-belt-detail__drape.jpg"
+  ],
+  "assets/images/prod-black-dress.jpg": [
+    "assets/images/angles/prod-black-dress__fit.jpg",
+    "assets/images/angles/prod-black-dress__detail.jpg",
+    "assets/images/angles/prod-black-dress__drape.jpg"
+  ],
+  "assets/images/prod-dupatta-detail.jpg": [
+    "assets/images/angles/prod-dupatta-detail__fit.jpg",
+    "assets/images/angles/prod-dupatta-detail__detail.jpg",
+    "assets/images/angles/prod-dupatta-detail__drape.jpg"
+  ],
+  "assets/images/prod-knit-top.jpg": [
+    "assets/images/angles/prod-knit-top__fit.jpg",
+    "assets/images/angles/prod-knit-top__detail.jpg",
+    "assets/images/angles/prod-knit-top__drape.jpg"
+  ],
+  "assets/images/prod-kurta-set.jpg": [
+    "assets/images/angles/prod-kurta-set__fit.jpg",
+    "assets/images/angles/prod-kurta-set__detail.jpg",
+    "assets/images/angles/prod-kurta-set__drape.jpg"
+  ],
+  "assets/images/prod-linen-dress.jpg": [
+    "assets/images/angles/prod-linen-dress__fit.jpg",
+    "assets/images/angles/prod-linen-dress__detail.jpg",
+    "assets/images/angles/prod-linen-dress__drape.jpg"
+  ],
+  "assets/images/prod-linen-rack.jpg": [
+    "assets/images/angles/prod-linen-rack__fit.jpg",
+    "assets/images/angles/prod-linen-rack__detail.jpg",
+    "assets/images/angles/prod-linen-rack__drape.jpg"
+  ],
+  "assets/images/prod-poplin-shirt.jpg": [
+    "assets/images/angles/prod-poplin-shirt__fit.jpg",
+    "assets/images/angles/prod-poplin-shirt__detail.jpg",
+    "assets/images/angles/prod-poplin-shirt__drape.jpg"
+  ],
+  "assets/images/prod-slip-dress.jpg": [
+    "assets/images/angles/prod-slip-dress__fit.jpg",
+    "assets/images/angles/prod-slip-dress__detail.jpg",
+    "assets/images/angles/prod-slip-dress__drape.jpg"
+  ],
+  "assets/images/prod-trousers-cream.jpg": [
+    "assets/images/angles/prod-trousers-cream__fit.jpg",
+    "assets/images/angles/prod-trousers-cream__detail.jpg",
+    "assets/images/angles/prod-trousers-cream__drape.jpg"
+  ]
+}
